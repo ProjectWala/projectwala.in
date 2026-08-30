@@ -82,7 +82,7 @@
                             <a class="btn btn-primary btn-lg border rounded-pill btn-orange btn-large" role="button"
                                 href="#projectCategories">Search Project Topic</a>
                             <a class="btn border rounded-pill btn btn-outline" role="button" href="courses-list.php"><i
-                                    class="fas fa-book"></i> Explore Courses</a>
+                                    class="fas fa-book"></i> Industrial Trainings</a>
                         </div>
                     </div>
                     <div class="col-lg-6">
@@ -171,6 +171,197 @@
                 </div>
             </div>
         </section>
+
+
+        <!-- PROJECTWALA SOFTWARE SECTION -->
+        <section id="pw-software" class="section project-wala-bg">
+            <div class="container" data-aos="fade-up">
+                <div class="row text-center mb-5">
+                    <div class="col-lg-8 mx-auto">
+                        <span class="badge rounded-pill px-4 py-2 mb-3 shadow-sm text-dark" style="background-color: var(--accent-color, #fd7e14); font-weight: 800; letter-spacing: 1px;">PROJECTWALA SOFTWARE</span>
+                        <h2 class="display-4 fw-bolder mb-3 text-dark">We Build Software That <span class="text-orange">Builds Your Business.</span></h2>
+                        <div class="title-shape mx-auto"><svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg"><path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path></svg></div>
+                        <p class="lead text-secondary mt-4">From business websites and web applications to mobile apps, branding and digital growth, ProjectWala helps businesses build, launch and grow their digital presence.</p>
+                    </div>
+                </div>
+
+                <!-- Pipeline / Flow -->
+                <div class="row mb-5 text-center d-none d-md-flex align-items-center justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="col-12">
+                        <div class="d-flex justify-content-between align-items-center flex-wrap px-4 py-3 rounded-pill bg-white shadow-sm border">
+                            <span class="fw-bold" style="font-size: 0.9rem;">Idea</span>
+                            <i class="fas fa-arrow-right text-orange mx-2"></i>
+                            <span class="fw-bold" style="font-size: 0.9rem;">Brand</span>
+                            <i class="fas fa-arrow-right text-orange mx-2"></i>
+                            <span class="fw-bold" style="font-size: 0.9rem;">Website</span>
+                            <i class="fas fa-arrow-right text-orange mx-2"></i>
+                            <span class="fw-bold" style="font-size: 0.9rem;">Application</span>
+                            <i class="fas fa-arrow-right text-orange mx-2"></i>
+                            <span class="fw-bold" style="font-size: 0.9rem;">Google Business</span>
+                            <i class="fas fa-arrow-right text-orange mx-2"></i>
+                            <span class="fw-bold" style="font-size: 0.9rem;">Promotion</span>
+                            <i class="fas fa-arrow-right text-orange mx-2"></i>
+                            <span class="fw-bold text-orange" style="font-size: 1rem;">Leads &amp; Growth</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pipeline Mobile View -->
+                <div class="row mb-5 d-flex d-md-none" data-aos="fade-up">
+                    <div class="col-12">
+                        <div class="bg-white rounded-4 p-4 shadow-sm border text-center">
+                            <h6 class="fw-bold text-secondary mb-3">Our Growth Pipeline</h6>
+                            <div class="d-flex flex-column gap-2 align-items-center">
+                                <span class="fw-bold">Idea</span>
+                                <i class="fas fa-arrow-down text-orange"></i>
+                                <span class="fw-bold">Brand</span>
+                                <i class="fas fa-arrow-down text-orange"></i>
+                                <span class="fw-bold">Website / App</span>
+                                <i class="fas fa-arrow-down text-orange"></i>
+                                <span class="fw-bold">Google Business</span>
+                                <i class="fas fa-arrow-down text-orange"></i>
+                                <span class="fw-bold text-orange">Leads &amp; Growth</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services Grid -->
+                <div class="row g-4 mb-5">
+                    <!-- Service 1 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card h-100 shadow-sm rounded-4 border-0">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-orange"><i class="fas fa-globe fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Business Websites</h4>
+                                <p class="text-secondary small flex-grow-1">Startups, local businesses, service businesses, educational organizations, and personal brands. SEO-ready and lead-generation websites.</p>
+                                <a href="contact-us" class="fw-bold text-dark text-decoration-none" style="font-size: 0.9rem;">Build My Website &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card h-100 shadow-sm rounded-4 border-0">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-orange"><i class="fas fa-laptop-code fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Web Applications</h4>
+                                <p class="text-secondary small flex-grow-1">CRM, ERP, Billing systems, LMS, HRMS, and business dashboards. Custom software built around your business process.</p>
+                                <a href="contact-us" class="fw-bold text-dark text-decoration-none" style="font-size: 0.9rem;">Build My Application &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card h-100 shadow-sm rounded-4 border-0">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-orange"><i class="fas fa-mobile-alt fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Mobile Apps</h4>
+                                <p class="text-secondary small flex-grow-1">Android, iOS, and cross-platform applications. Business apps, customer-facing apps, and internal workforce apps.</p>
+                                <a href="contact-us" class="fw-bold text-dark text-decoration-none" style="font-size: 0.9rem;">Build My App &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card h-100 shadow-sm rounded-4 border-0">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-orange"><i class="fab fa-google fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Google Business Profile</h4>
+                                <p class="text-secondary small flex-grow-1">Profile setup, optimization, review strategy, and local SEO fundamentals. Help customers discover your business locally.</p>
+                                <a href="contact-us" class="fw-bold text-dark text-decoration-none" style="font-size: 0.9rem;">Improve My Local Presence &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card h-100 shadow-sm rounded-4 border-0">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-orange"><i class="fas fa-paint-brush fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Branding &amp; Digital Identity</h4>
+                                <p class="text-secondary small flex-grow-1">Logo design, color palette, typography, brand guidelines, and Canva assets. Create a consistent digital identity for your business.</p>
+                                <a href="contact-us" class="fw-bold text-dark text-decoration-none" style="font-size: 0.9rem;">Build My Brand &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card h-100 shadow-sm rounded-4 border-0">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-orange"><i class="fas fa-bullhorn fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Digital Media &amp; Promotions</h4>
+                                <p class="text-secondary small flex-grow-1">Social media creatives, campaign assets, and promotional content. Services that complement software and business growth.</p>
+                                <a href="contact-us" class="fw-bold text-dark text-decoration-none" style="font-size: 0.9rem;">Promote My Business &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 7 (Centered) -->
+                    <div class="col-md-4 mx-auto" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card h-100 shadow-sm rounded-4 border-0" style="background: var(--accent-color, #fd7e14); color: white;">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="mb-3 text-white"><i class="fas fa-chart-line fa-2x"></i></div>
+                                <h4 class="h5 fw-bold">Digital Marketing</h4>
+                                <p class="small flex-grow-1">Lead-gen funnels, landing pages, basic SEO, and Meta Ads. Turn your digital presence into a source of business leads.</p>
+                                <a href="contact-us" class="fw-bold text-white text-decoration-none" style="font-size: 0.9rem;">Grow My Business &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS & TECH SECTION -->
+        <section class="section light-background">
+            <div class="container">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-5" data-aos="fade-right">
+                        <h3 class="h2 fw-bold mb-4">From Idea to Launch</h3>
+                        <p class="text-secondary mb-4">Our structured software engineering process ensures your digital product is delivered securely, on time, and built to scale.</p>
+                        <div class="d-flex flex-column gap-3">
+                            <div class="d-flex align-items-start">
+                                <div class="bg-dark text-white rounded-circle d-flex justify-content-center align-items-center me-3 flex-shrink-0" style="width: 40px; height: 40px; font-weight: bold;">01</div>
+                                <div><h5 class="fw-bold mb-1">Understand</h5><p class="text-secondary small mb-0">We understand your business and requirements.</p></div>
+                            </div>
+                            <div class="d-flex align-items-start">
+                                <div class="bg-dark text-white rounded-circle d-flex justify-content-center align-items-center me-3 flex-shrink-0" style="width: 40px; height: 40px; font-weight: bold;">02</div>
+                                <div><h5 class="fw-bold mb-1">Plan</h5><p class="text-secondary small mb-0">We define the technology, features, and digital strategy.</p></div>
+                            </div>
+                            <div class="d-flex align-items-start">
+                                <div class="bg-dark text-white rounded-circle d-flex justify-content-center align-items-center me-3 flex-shrink-0" style="width: 40px; height: 40px; font-weight: bold;">03</div>
+                                <div><h5 class="fw-bold mb-1">Build</h5><p class="text-secondary small mb-0">We design and develop your website, app, or assets.</p></div>
+                            </div>
+                            <div class="d-flex align-items-start">
+                                <div class="bg-dark text-white rounded-circle d-flex justify-content-center align-items-center me-3 flex-shrink-0" style="width: 40px; height: 40px; font-weight: bold;">04</div>
+                                <div><h5 class="fw-bold mb-1">Launch</h5><p class="text-secondary small mb-0">We deploy your solution and make it production-ready.</p></div>
+                            </div>
+                            <div class="d-flex align-items-start">
+                                <div class="text-white rounded-circle d-flex justify-content-center align-items-center me-3 flex-shrink-0" style="width: 40px; height: 40px; font-weight: bold; background-color: var(--accent-color, #fd7e14);">05</div>
+                                <div><h5 class="fw-bold mb-1">Grow</h5><p class="text-secondary small mb-0">We help with visibility, marketing, and ongoing improvements.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1 mt-5 mt-lg-0" data-aos="fade-left">
+                        <div class="p-5 rounded-4 shadow-sm bg-white border">
+                            <h4 class="fw-bold mb-4">Full-Stack Engineering Capability</h4>
+                            <p class="text-secondary mb-4">We choose technology based on the business problem, ensuring scalable, secure, and modern solutions.</p>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="badge bg-light text-dark border p-2">Vue.js</span>
+                                <span class="badge bg-light text-dark border p-2">React &amp; Angular</span>
+                                <span class="badge bg-light text-dark border p-2">ASP.NET Core</span>
+                                <span class="badge bg-light text-dark border p-2">PHP</span>
+                                <span class="badge bg-light text-dark border p-2">SQL &amp; MongoDB</span>
+                                <span class="badge bg-light text-dark border p-2">Supabase</span>
+                                <span class="badge bg-light text-dark border p-2">AI-Assisted Dev</span>
+                                <span class="badge bg-light text-dark border p-2">Git / GitHub</span>
+                                <span class="badge bg-light text-dark border p-2">Cloud Deployment</span>
+                            </div>
+                            <div class="alert mb-0 border-0" style="background-color: #fff3cd; color: #856404; font-size: 0.9rem;">
+                                <i class="fas fa-info-circle me-2"></i> Our tech stack evolves with industry standards, bridging our production environment with our Academy training.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>        
 
         <section class="bg-transparent services section" id="projectCategories">
             <div class="container section-title" data-aos="fade-up">
