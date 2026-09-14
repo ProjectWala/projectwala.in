@@ -20,6 +20,11 @@ RewriteRule ^contacts/?$ ContactUs.php [L]
 RewriteRule ^contact-us/?$ ContactUs.php [L]
 RewriteRule ^about-us/?$ aboutus.php [L]
 RewriteRule ^tutorials/?$ tutorials.php [L]
+RewriteRule ^product-development-business-applications-website-software-mobile-application/?$ product-development-business-applications-website-software-mobile-application.php [L]
+RewriteRule ^ai-master-class-for-vibe-coding-full-stack-application-development/?$ ai-master-class-for-vibe-coding-full-stack-application-development.php [L]
+RewriteRule ^digital-marketing-services-with-google-business-meta-ads/?$ digital-marketing-services-with-google-business-meta-ads.php [L]
+RewriteRule ^digital-marketing-services/?$ digital-marketing-services-with-google-business-meta-ads.php [L]
+RewriteRule ^digital-marketing/?$ digital-marketing-services-with-google-business-meta-ads.php [L]
 
 # Tutorial detail pages 
 RewriteRule ^tutorials/how-to-run-local-php-project-using-xampp-mysql-server/?$ tutorials/how-to-run-local-php-project-using-xampp-mysql-server.php [L] 
@@ -29,8 +34,12 @@ RewriteRule ^electronics-ece-btech-engineering-projects-list/?$ electronics-ece-
 RewriteRule ^machenical-me-btech-engineering-projects-list/?$ machenical-me-btech-engineering-projects-list.php [L]
 
 RewriteRule ^courses/?$ courses-list.php [L]
+RewriteRule ^trainings/?$ courses-list.php [L]
 # Course ID rewrite (e.g. /courses/1 → PHP file)
 RewriteRule ^courses/([0-9]+)/?$ courses/course-details.php?id=$1 [L,QSA]
+RewriteRule ^courses/c-sharp-dot-net-fundamentals/?$ courses/c-sharp-dot-net-fundamentals.php [L]
+RewriteRule ^courses/frontend-dev-vuejs-bootstrap5/?$ courses/frontend-dev-vuejs-bootstrap5.php [L]
+RewriteRule ^courses/fullstack-asp-dot-net-mvc-core/?$ courses/fullstack-asp-dot-net-mvc-core.php [L]
+RewriteRule ^courses/backend-dev-web-api/?$ courses/backend-dev-web-api.php [L]
 RewriteRule ^courses/digital-marketting-using-ai-with-gemini/?$ courses/digital-marketting-using-ai-with-gemini.php [L]
 RewriteRule ^courses/industrial-training-ai-fullstack/?$ courses/industrial-training-ai-fullstack.php [L]
-RewriteRule ^courses/fullstack-asp-dot-net-mvc-core/?$ courses/fullstack-asp-dot-net-mvc-core.php [L]

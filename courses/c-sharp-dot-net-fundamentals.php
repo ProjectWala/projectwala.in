@@ -11,9 +11,7 @@
 </head>
 
 <body class="index-page" style="font-size: 12px;">
-    <header class="shadow-sm header sticky-top" id="header">
-        <?php include("../partials/menu.php"); ?>
-    </header>
+     <?php include("../partials/menu.php"); ?>
     <main class="main">
         <section id="contact" class="contact section light-background">
             <div class="container" data-aos="fade-up" data-aos-delay="100">

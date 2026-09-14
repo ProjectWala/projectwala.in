@@ -8,13 +8,13 @@
     <meta name="description" content="Explore Project Wala India crash courses. Master Full Stack, Frontend (VueJS, Bootstrap 5), Backend (Web API, PHP), and C#.Net programming with live projects." />
     <meta name="keywords" content="Crash Courses, Full Stack Training, Frontend Development, VueJS, Backend Development, C#.Net, ASP.NET Core MVC, Web API, Project Training, Project Wala India" />
     
-    <link rel="canonical" href="https://projectwala.in/courses-list.php" />
+    <link rel="canonical" href="https://projectwala.in/courses" />
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Project Wala India Courses | Full Stack, Frontend, Backend & C# Training" />
     <meta property="og:description" content="Explore Project Wala India crash courses. Master Full Stack, Frontend (VueJS, Bootstrap 5), Backend (Web API, PHP), and C#.Net programming with live projects." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://projectwala.in/courses-list.php" />
+    <meta property="og:url" content="https://projectwala.in/courses" />
     <meta property="og:image" content="https://projectwala.in/assets/img/logoOp05.webp" />
     <meta property="og:site_name" content="Project Wala India" />
 
@@ -85,7 +85,7 @@
                                             src="assets/img/logo/sql-logo.png" style="width: 41px;">
                                     </div>
                                     <div class="col-auto text-end">
-                                        <a href="./courses/c-sharp-dot-net-fundamentals.php"
+                                        <a href="<?= $base_path ?>/courses/c-sharp-dot-net-fundamentals"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
                                     </div>
                                 </div>
@@ -121,12 +121,12 @@
                                     JS Frameworks ReactJS Angular VueJs | Mini Project</p>
                                 <div class="row">
                                     <div class="col text-start"><img
-                                            class="rounded-circle img-fluid border border-1 border-success shadow-sm me-1"
+                                             class="rounded-circle img-fluid border border-1 border-success shadow-sm me-1"
                                             src="assets/img/logo/vuejs-logo.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid border border-1 border-dark shadow-sm me-1"
                                             src="assets/img/logo/bootstrap5-logo.png" style="width: 41px;"></div>
                                     <div class="col-auto text-end">
-                                        <a href="./courses/frontend-dev-vuejs-bootstrap5.php"
+                                        <a href="<?= $base_path ?>/courses/frontend-dev-vuejs-bootstrap5"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
                                     </div>
                                 </div>
@@ -171,7 +171,7 @@
                                             class="rounded-circle img-fluid shadow-sm me-1"
                                             src="assets/img/logo/sql-logo.png" style="width: 41px;"></div>
                                     <div class="col-auto text-end">
-                                        <a href="./courses/fullstack-asp-dot-net-mvc-core.php"
+                                        <a href="<?= $base_path ?>/courses/fullstack-asp-dot-net-mvc-core"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
                                     </div>
                                 </div>
@@ -214,7 +214,7 @@
                                             class="rounded-circle img-fluid shadow-sm me-1"
                                             src="assets/img/logo/sql-logo.png" style="width: 41px;"></div>
                                     <div class="col-auto text-end">
-                                        <a href="./courses/backend-dev-web-api.php"
+                                        <a href="<?= $base_path ?>/courses/backend-dev-web-api"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
                                     </div>
                                 </div>
@@ -250,7 +250,7 @@
                                         <img class="rounded-circle img-fluid shadow-sm me-1" src="assets/img/icons/chat-gpt-logo.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
                                     </div>
                                     <div class="col-auto text-end">
-                                        <a href="./courses/digital-marketting-using-ai-with-gemini"
+                                        <a href="<?= $base_path ?>/courses/digital-marketting-using-ai-with-gemini"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
                                     </div>
                                 </div>
@@ -288,7 +288,7 @@
                                         <img class="rounded-circle img-fluid shadow-sm me-1" src="assets/img/icons/male_users_comments.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
                                     </div>
                                     <div class="col-auto text-end">
-                                        <a href="./courses/industrial-training-ai-fullstack.php"
+                                        <a href="<?= $base_path ?>/courses/industrial-training-ai-fullstack"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
                                     </div>
                                 </div>

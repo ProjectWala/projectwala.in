@@ -9,6 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
     <title>AI Master Class for Vibe Coding & Full Stack Development | Project Wala</title>
     <meta name="description" content="Join our AI Master Class for vibe coding and full stack application development. Learn why the job market is shifting and how AI is essential for developers.">
+    <link rel="canonical" href="https://projectwala.in/ai-master-class-for-vibe-coding-full-stack-application-development">
     <?php include("partials/links_css.php"); ?>
     <style>
         .hero-bg-fade {

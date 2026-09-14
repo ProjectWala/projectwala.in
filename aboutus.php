@@ -39,7 +39,7 @@
                         <path d="M 0,10 C 40,0 60,20 100,10 C 140,0 160,20 200,10" fill="none" stroke="currentColor" stroke-width="2"></path>
                     </svg>
                 </div>
-                <p>Educators | Project Trainers | Mock Interview Preparation</p>
+                <p>Software Web Developers | Project Trainers</p>
             </div>
             <div class="container" data-aos="fade-up" data-aos-delay="100">
                 <div class="row align-items-center">

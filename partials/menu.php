@@ -4,7 +4,7 @@ include_once __DIR__ . '/../assets/code/php/helper.php';
 $base_path = getBasePath();
 
 ?>
-<header class="shadow-sm header sticky-top pe-4" id="header">
+<header class="shadow-sm header sticky-top pe-4 pt-3" id="header">
     <div
         class="container-fluid d-flex justify-content-between align-items-center header-container container-xl position-relative pe-3">
         <a class="d-flex align-items-center me-auto logo me-xl-0" href="<?= $base_path ?>">
@@ -13,7 +13,7 @@ $base_path = getBasePath();
         <nav id="navmenu" class="navmenu">
             <ul>
                 <li><a href="<?= $base_path ?>/">Home</a></li>
-                <li><a href="<?= $base_path ?>/courses-list.php">Courses</a></li>
+                <li><a href="<?= $base_path ?>/courses">Trainings</a></li>
                 <li><a class="d-block d-xl-none"
                         href="<?= $base_path ?>/cse-bca-mca-it-Computer-science-btech-projects-list/">Computer Science
                         CS
