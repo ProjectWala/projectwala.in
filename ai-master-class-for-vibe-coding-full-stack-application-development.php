@@ -159,6 +159,14 @@
                                     <p class="text-muted">Mock interviews, system design architecture, and resume building to ensure you crack high-LPA jobs.</p>
                                 </li>
                             </ul>
+                            <div class="mt-4 pt-3 border-top d-flex flex-wrap gap-2" data-aos="fade-up" data-aos-delay="600">
+                                <a href="javascript:void(0)" onclick="openWhatsAppChat('Hi ProjectWala, I want to enroll in the AI Master Class for Vibe Coding & Full Stack Development.')" class="btn btn-orange rounded-pill px-4 py-2 fw-bold text-decoration-none shadow-sm">
+                                    <i class="fab fa-whatsapp me-1"></i> Apply &amp; Reserve Seat
+                                </a>
+                                <a href="contact-us" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-bold text-decoration-none">
+                                    Request Course Brochure
+                                </a>
+                            </div>
                         </div>
                     </div>
                     <div class="col-lg-6 order-lg-1 mt-4 mt-lg-0 text-center" data-aos="fade-right" data-aos-delay="300">

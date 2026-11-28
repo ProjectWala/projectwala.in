@@ -38,6 +38,7 @@ $base_path = getBasePath();
                     </ul>
                 </li>
                 <li><a href="<?= $base_path ?>/tutorials">Tutorials</a></li>
+                <li><a href="<?= $base_path ?>/hire-a-developer">Hire a Developer</a></li>
                 <li><a href="<?= $base_path ?>/about-us">About</a></li>
                 <li><a href="<?= $base_path ?>/contact-us">Contact us</a></li>
             </ul>

@@ -25,6 +25,8 @@ RewriteRule ^ai-master-class-for-vibe-coding-full-stack-application-development/
 RewriteRule ^digital-marketing-services-with-google-business-meta-ads/?$ digital-marketing-services-with-google-business-meta-ads.php [L]
 RewriteRule ^digital-marketing-services/?$ digital-marketing-services-with-google-business-meta-ads.php [L]
 RewriteRule ^digital-marketing/?$ digital-marketing-services-with-google-business-meta-ads.php [L]
+RewriteRule ^hire-a-developer/?$ hire-a-developer.php [L]
+RewriteRule ^hire-developer/?$ hire-a-developer.php [L]
 
 # Tutorial detail pages 
 RewriteRule ^tutorials/how-to-run-local-php-project-using-xampp-mysql-server/?$ tutorials/how-to-run-local-php-project-using-xampp-mysql-server.php [L] 

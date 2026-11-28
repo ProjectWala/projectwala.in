@@ -1,3 +1,7 @@
+<?php
+include_once("./assets/code/php/helper.php");
+$base_path = getBasePath();
+?>
 <!DOCTYPE html>
 <html data-bs-theme="light" lang="en">
 
@@ -32,7 +36,7 @@
     <?php include("partials/menu.php"); ?>
     <main class="main">
         <section id="hero" class="hero section"
-            style="background: url(&quot;assets/img/logoOp05.webp&quot;);padding-top: 40px;">
+            style="background: url(&quot;<?= $base_path ?>/assets/img/logoOp05.webp&quot;);padding-top: 40px;">
             <div class="container section-title" style="padding-bottom: 40px;">
                 <h1 class="display-6 rubberBand animated text-gradiant"><strong>Crash Courses</strong></h1>
                 <div class="title-shape"><svg viewBox="0 0 200 20" xmlns="http://www.w3.org/2000/svg">
@@ -78,11 +82,11 @@
                                 <div class="row">
                                     <div class="col text-start">
                                         <img class="rounded-circle img-fluid me-1"
-                                            src="assets/img/logo/c-sharp-logo.png" style="width: 41px;">
+                                            src="<?= $base_path ?>/assets/img/logo/c-sharp-logo.png" style="width: 41px;">
                                         <img class="rounded-circle img-fluid shadow-sm me-1"
-                                            src="assets/img/logo/aspnet.png" style="width: 41px;">
+                                            src="<?= $base_path ?>/assets/img/logo/aspnet.png" style="width: 41px;">
                                         <img class="rounded-circle img-fluid shadow-sm me-1"
-                                            src="assets/img/logo/sql-logo.png" style="width: 41px;">
+                                            src="<?= $base_path ?>/assets/img/logo/sql-logo.png" style="width: 41px;">
                                     </div>
                                     <div class="col-auto text-end">
                                         <a href="<?= $base_path ?>/courses/c-sharp-dot-net-fundamentals"
@@ -122,9 +126,9 @@
                                 <div class="row">
                                     <div class="col text-start"><img
                                              class="rounded-circle img-fluid border border-1 border-success shadow-sm me-1"
-                                            src="assets/img/logo/vuejs-logo.png" style="width: 41px;"><img
+                                            src="<?= $base_path ?>/assets/img/logo/vuejs-logo.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid border border-1 border-dark shadow-sm me-1"
-                                            src="assets/img/logo/bootstrap5-logo.png" style="width: 41px;"></div>
+                                            src="<?= $base_path ?>/assets/img/logo/bootstrap5-logo.png" style="width: 41px;"></div>
                                     <div class="col-auto text-end">
                                         <a href="<?= $base_path ?>/courses/frontend-dev-vuejs-bootstrap5"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
@@ -163,13 +167,13 @@
                                 <div class="row">
                                     <div class="col text-start"><img
                                             class="rounded-circle img-fluid border border-1 border-success shadow-sm me-1"
-                                            src="assets/img/logo/vuejs-logo.png" style="width: 41px;"><img
+                                            src="<?= $base_path ?>/assets/img/logo/vuejs-logo.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid border border-1 border-dark me-1"
-                                            src="assets/img/logo/bootstrap5-logo.png" style="width: 41px;"><img
+                                            src="<?= $base_path ?>/assets/img/logo/bootstrap5-logo.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid shadow-sm me-1"
-                                            src="assets/img/logo/aspnet.png" style="width: 41px;"><img
+                                            src="<?= $base_path ?>/assets/img/logo/aspnet.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid shadow-sm me-1"
-                                            src="assets/img/logo/sql-logo.png" style="width: 41px;"></div>
+                                            src="<?= $base_path ?>/assets/img/logo/sql-logo.png" style="width: 41px;"></div>
                                     <div class="col-auto text-end">
                                         <a href="<?= $base_path ?>/courses/fullstack-asp-dot-net-mvc-core"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
@@ -208,11 +212,11 @@
                                     Mini Project</p>
                                 <div class="row">
                                     <div class="col text-start"><img class="rounded-circle img-fluid me-1"
-                                            src="assets/img/logo/c-sharp-logo.png" style="width: 41px;"><img
+                                            src="<?= $base_path ?>/assets/img/logo/c-sharp-logo.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid shadow-sm me-1"
-                                            src="assets/img/logo/aspnet.png" style="width: 41px;"><img
+                                            src="<?= $base_path ?>/assets/img/logo/aspnet.png" style="width: 41px;"><img
                                             class="rounded-circle img-fluid shadow-sm me-1"
-                                            src="assets/img/logo/sql-logo.png" style="width: 41px;"></div>
+                                            src="<?= $base_path ?>/assets/img/logo/sql-logo.png" style="width: 41px;"></div>
                                     <div class="col-auto text-end">
                                         <a href="<?= $base_path ?>/courses/backend-dev-web-api"
                                             class="btn btn-primary border rounded btn-orange" type="button">Details</a>
@@ -247,7 +251,7 @@
                                 <p class="minHeight85 text-start card-text">Google Gemini for Marketing | Instant Landing Page | SEO &amp; Keywords | Social Media Content Creation | Instagram Optimization | Google Business Profile</p>
                                 <div class="row">
                                     <div class="col text-start">
-                                        <img class="rounded-circle img-fluid shadow-sm me-1" src="assets/img/icons/chat-gpt-logo.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
+                                        <img class="rounded-circle img-fluid shadow-sm me-1" src="<?= $base_path ?>/assets/img/icons/chat-gpt-logo.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
                                     </div>
                                     <div class="col-auto text-end">
                                         <a href="<?= $base_path ?>/courses/digital-marketting-using-ai-with-gemini"
@@ -284,8 +288,8 @@
                                 <p class="minHeight85 text-start card-text">Fast pace development from basics to deployment | AI for Frontend (FE), Backend (BE), Database (DB) | Hosting a live project | Mentorship | Assignments.</p>
                                 <div class="row">
                                     <div class="col text-start">
-                                        <img class="rounded-circle img-fluid shadow-sm me-1" src="assets/img/icons/chat-gpt-logo.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
-                                        <img class="rounded-circle img-fluid shadow-sm me-1" src="assets/img/icons/male_users_comments.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
+                                        <img class="rounded-circle img-fluid shadow-sm me-1" src="<?= $base_path ?>/assets/img/icons/chat-gpt-logo.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
+                                        <img class="rounded-circle img-fluid shadow-sm me-1" src="<?= $base_path ?>/assets/img/icons/male_users_comments.png" style="width: 41px; background-color: #f8f9fa; padding: 5px;">
                                     </div>
                                     <div class="col-auto text-end">
                                         <a href="<?= $base_path ?>/courses/industrial-training-ai-fullstack"
